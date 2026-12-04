@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "parametros": "--js-runtimes deno --hls-prefer-ffmpeg --merge-output-format mp4",
+  "canal": "stable",
+  "nota": "Parámetros iniciales"
+}
